@@ -6,15 +6,25 @@
 
 <p align="center"><a href="https://kyo877.github.io/Flow.MY_Android/"><img src="assets/try.svg" width="320" alt="Try Flow.MY in your browser"></a><br><sub>Try a wallet transfer · Split a bill · See your budget change</sub></p>
 
-<p align="center"><strong>No bank login　·　No cloud account　·　No internet permission in the Android app</strong><br><sub>Android app 2.5.5　 /　 Google Play release planned</sub></p>
+<p align="center"><strong>No bank login　·　No cloud account　·　No internet permission in the Android app</strong><br><sub>Android app 3.2.0　 /　 Google Play release planned</sub></p>
 
 <p align="center"><a href="#capture">Capture</a> &nbsp; · &nbsp; <a href="#split">Split</a> &nbsp; · &nbsp; <a href="#insights">Insights</a> &nbsp; · &nbsp; <a href="#style">Style</a> &nbsp; · &nbsp; <a href="#privacy">Privacy</a></p>
 
 <table width="100%"><tr><td valign="middle" align="left" width="64%"><kbd> 01 / TODAY </kbd><h2>Can I still get that kopi?</h2><p>Start the day with <strong>RM 42.68</strong>. A nasi lemak and a kopi ais later, here’s where you stand.</p><p>☕　Kopi ais　<b>− RM 3.20</b><br>🍚　Nasi lemak　<b>− RM 7.50</b></p><h1>RM 31.98</h1><p><strong>Left today</strong>　 ·　 15 days left this cycle</p><img src="assets/total.svg" width="100%" alt="53.4% of the monthly budget spent"><p>RM 720.40 spent　 /　 RM 1,350 budget</p></td><td valign="middle" align="center" width="36%"><img src="assets/home.png" width="236" alt="Jade home screen"></td></tr></table>
 
+## What’s new in 3.2.0
+
+![Flow.MY 3.2.0 — three palettes](assets/themes.png)
+
+- Kuala Lumpur skyline on the daily budget card, larger amounts, refined category icons and floating navigation.
+- Improved category rings, gradients and transaction layout.
+- Themed review and saved-payment alerts with a shrinking countdown line.
+
+The web preview simulates a wallet and selected actions with fictional money. Actual Android screens are shown in the gallery.
+
 ## Capture
 
-<table width="100%"><tr><td valign="middle" align="left" width="50%"><img src="assets/pay.svg" width="39" alt=""><h3>Pay by phone</h3><p>Choose which payment apps to monitor. Flow.MY reads eligible alerts and can record recognised purchases automatically.</p></td><td valign="middle" align="left" width="50%"><img src="assets/coin.svg" width="39" alt=""><h3>Scan a receipt</h3><p>Share a receipt or payment screenshot for on-device recognition. Review the details and select which purchases to keep.</p></td></tr><tr><td valign="middle" align="left" width="50%"><img src="assets/pen.svg" width="39" alt=""><h3>Pay in cash</h3><p>Enter sen directly. <code>825</code> becomes <b>RM 8.25</b>. Type a quick note or use offline voice entry on supported devices.</p></td><td valign="middle" align="left" width="50%"><img src="assets/time.svg" width="39" alt=""><h3>Review on your time</h3><p>Get instant prompts, set a threshold or check pending entries in the evening. Choose Auto, 8 s or 10 s for themed pop-ups.</p></td></tr></table>
+<table width="100%"><tr><td valign="middle" align="left" width="50%"><img src="assets/pay.svg" width="39" alt=""><h3>Pay by phone</h3><p>Choose which payment apps to monitor. Flow.MY reads eligible alerts and can record recognised purchases automatically.</p></td><td valign="middle" align="left" width="50%"><img src="assets/coin.svg" width="39" alt=""><h3>Scan a receipt</h3><p>Share a receipt or payment screenshot for on-device recognition. Review the details and select which purchases to keep.</p></td></tr><tr><td valign="middle" align="left" width="50%"><img src="assets/pen.svg" width="39" alt=""><h3>Pay in cash</h3><p>Enter sen directly. <code>825</code> becomes <b>RM 8.25</b>. Type a quick note or use offline voice entry on supported devices.</p></td><td valign="middle" align="left" width="50%"><img src="assets/time.svg" width="39" alt=""><h3>Review on your time</h3><p>Get instant prompts, set a threshold or check pending entries in the evening. Choose Auto, 8 s or 10 s for themed pop-ups. A shrinking line shows remaining time. Timed overlays require Android permission; ordinary system notifications are the fallback.</p></td></tr></table>
 
 <table width="100%"><tr><td valign="middle" align="left" width="50%"><b>01　/　Needs review</b><br><br><img src="assets/payment.png" width="100%" alt="Test payment prompt"><br><br>Correct the amount, pick a category or skip it.</td><td valign="middle" align="left" width="50%"><b>02　/　Already saved</b><br><br><img src="assets/saved.png" width="100%" alt="Saved purchase"><br><br>Change the category, split the bill or undo it.</td></tr></table>
 
@@ -42,7 +52,7 @@
 
 ## Privacy
 
-**What stays on your device?** Flow.MY 2.5.5 stores entries locally, processes receipt images on the phone and does not request Android’s INTERNET permission. Automatic Android backup is disabled. Export an encrypted backup before changing phones.
+**What stays on your device?** Flow.MY 3.2.0 stores entries locally, processes receipt images on the phone and does not request Android’s INTERNET permission. Automatic Android backup is disabled. Export an encrypted backup before changing phones.
 
 **The interactive web demo** uses fictional payments. It never reads your phone’s notifications or connects to a bank. Your demo entries stay in the tab until you reload or reset it.
 
@@ -53,5 +63,5 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<p align="center"><a href="https://kyo877.github.io/Flow.MY_Android/"><strong>Open the interactive demo ↗</strong></a><br><br><b>Flow.MY　✦　Made in Malaysia by <a href="https://github.com/Kyo877">@Kyo877</a></b><br><sub>Android · 2.5.5 · Interface previews use fictional transactions and separate test notifications.</sub></p>
+<p align="center"><a href="https://kyo877.github.io/Flow.MY_Android/"><strong>Open the interactive demo ↗</strong></a><br><br><b>Flow.MY　✦　Made in Malaysia by <a href="https://github.com/Kyo877">@Kyo877</a></b><br><sub>Android · 3.2.0 · Interface previews use fictional transactions and separate test notifications.</sub></p>
 
