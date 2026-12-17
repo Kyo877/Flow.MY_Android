@@ -1,94 +1,57 @@
-![Flow.MY — Every ringgit. Every sen. An Android expense tracker for Malaysia.](images/flow.png)
+<p align="center"><img src="assets/mark.svg" width="72" alt=""></p>
 
-<div align="center">
+<h1 align="center">Flow.MY</h1>
 
-**[Payments](#payments)　·　[Split bills](#split-bills)　·　[Insights](#insights)　·　[Quick entry](#quick-entry)　·　[Themes](#themes)　·　[Widgets](#widgets)　·　[Privacy](#privacy)**
+<p align="center"><strong>Every ringgit. Every sen.</strong><br>Personal spending on Android, made in Malaysia.</p>
 
-</div>
+<p align="center"><a href="https://kyo877.github.io/Flow.MY_Android/"><img src="assets/try.svg" width="320" alt="Try Flow.MY in your browser"></a><br><sub>Simulate a payment · Split a bill · See your budget change</sub></p>
 
-# How much can I spend today?
+<p align="center"><strong>No bank login　·　No cloud account　·　No internet permission in the Android app</strong><br><sub>Android app 2.5.5　 /　 Google Play release planned</sub></p>
 
-A kopi ais for RM 3.20. Nasi lemak for RM 7.50. A dinner you paid for, but only a quarter of it was yours. **Flow.MY** keeps track of what you actually spent across cash, cards and e-wallets.
+<p align="center"><a href="#capture">Capture</a> &nbsp; · &nbsp; <a href="#split">Split</a> &nbsp; · &nbsp; <a href="#insights">Insights</a> &nbsp; · &nbsp; <a href="#style">Style</a> &nbsp; · &nbsp; <a href="#privacy">Privacy</a></p>
 
-In the example above, the day started with **RM 42.68** available. After breakfast, there’s **RM 31.98** left for today.
+<table width="100%"><tr><td valign="middle" align="left" width="64%"><kbd> 01 / TODAY </kbd><h2>Can I still get that kopi?</h2><p>Start the day with <strong>RM 42.68</strong>. A nasi lemak and a kopi ais later, here’s where you stand.</p><p>☕　Kopi ais　<b>− RM 3.20</b><br>🍚　Nasi lemak　<b>− RM 7.50</b></p><h1>RM 31.98</h1><p><strong>Left today</strong>　 ·　 15 days left this cycle</p><img src="assets/total.svg" width="100%" alt="53.4% of the monthly budget spent"><p>RM 720.40 spent　 /　 RM 1,350 budget</p></td><td valign="middle" align="center" width="36%"><img src="assets/home.png" width="236" alt="Jade home screen"></td></tr></table>
 
-> Android project showcase · Interface previews from Flow.MY 2.5.5 with fictional transactions. The notification cards show two separate Android test examples.
+## Capture
 
-## Payments
+<table width="100%"><tr><td valign="middle" align="left" width="50%"><img src="assets/pay.svg" width="39" alt=""><h3>Pay by phone</h3><p>Choose which payment apps to monitor. Flow.MY reads eligible alerts and can record recognised purchases automatically.</p></td><td valign="middle" align="left" width="50%"><img src="assets/coin.svg" width="39" alt=""><h3>Scan a receipt</h3><p>Share a receipt or payment screenshot for on-device recognition. Review the details and select which purchases to keep.</p></td></tr><tr><td valign="middle" align="left" width="50%"><img src="assets/pen.svg" width="39" alt=""><h3>Pay in cash</h3><p>Enter sen directly. <code>825</code> becomes <b>RM 8.25</b>. Type a quick note or use offline voice entry on supported devices.</p></td><td valign="middle" align="left" width="50%"><img src="assets/time.svg" width="39" alt=""><h3>Review on your time</h3><p>Get instant prompts, set a threshold or check pending entries in the evening. Choose Auto, 8 s or 10 s for themed pop-ups.</p></td></tr></table>
 
-![Two notification examples showing amount correction, categories, split bills and undo.](images/review.png)
+<table width="100%"><tr><td valign="middle" align="left" width="50%"><b>01　/　Needs review</b><br><br><img src="assets/payment.png" width="100%" alt="Test payment prompt"><br><br>Correct the amount, pick a category or skip it.</td><td valign="middle" align="left" width="50%"><b>02　/　Already saved</b><br><br><img src="assets/saved.png" width="100%" alt="Saved purchase"><br><br>Change the category, split the bill or undo it.</td></tr></table>
 
-**From a payment alert to a ledger entry.** Choose which banking and wallet apps Flow.MY can monitor. With notification access, it can pick up readable payment alerts and record recognised purchases automatically.
+<details><summary><strong>What if the alert is missing or the payment was a transfer?</strong></summary><p>Payment apps can hide details. Enter the purchase manually or scan a screenshot. Separate internal transfers from spending and confirm ambiguous payments before they affect totals. Merchant rules help with repeat purchases.</p></details>
 
-- **Review uncertain payments.** Confirm the expense, correct the amount, choose a category or ignore it. Pending entries stay out of your totals.
-- **Keep transfers separate.** Moving money between your own accounts shouldn’t eat into your lunch budget. Review an ambiguous transfer before counting it as spending.
-- **Choose the timing.** Get immediate prompts, review in the evening or set an amount threshold. Themed pop-ups offer Auto, 8 s and 10 s with Android’s display-over-other-apps permission.
-- **Correct a saved entry.** Change its category, split it or undo it. Merchant rules help categorise repeat purchases.
+## Split
 
-Some payment apps hide details or send no readable notification. A receipt, screenshot or manual entry can fill in the gap.
-
-## Split bills
-
-![A four-person AA split of an RM 84 mamak dinner, with RM 21 as the personal share.](images/split.png)
-
-**You paid RM 84. Your part was RM 21.** Pick four people, including yourself. Flow.MY counts your share toward spending and keeps track of the RM 63 your friends owe.
-
-| At the table | How to split |
-| --- | --- |
-| Everyone shares the dishes | Pick a headcount for an equal split. Names are optional. |
-| Everyone orders separately | Enter each subtotal. Service charges, taxes, discounts and rounding are shared proportionally. |
-| Someone covers an extra item | Set individual amounts and track repayments by person. |
+<table width="100%"><tr><td valign="middle" align="center" width="37%"><img src="assets/split.png" width="224" alt="Four people selected, RM 21 per person"></td><td valign="middle" align="left" width="63%"><kbd> AA / MAMAK DINNER </kbd><h2>Four friends, one bill.</h2><p>You paid <b>RM 84.00</b> for the table. Tap <kbd>4</kbd> and include yourself. No names required.</p><img src="assets/meal.svg" width="100%" alt="Four equal shares of RM 21"><h3>RM 21 yours　·　RM 63 owed to you</h3><p><b>Equal</b>　Split by headcount or name.<br><b>By order</b>　Share fees, tax, discounts and rounding in proportion to each meal.<br><b>Custom</b>　Assign individual amounts.</p><p>Track who has paid you back as repayments arrive.</p></td></tr></table>
 
 ## Insights
 
-![Ocean light theme showing the searchable ledger, category totals and spending calendar.](images/insights.png)
+<table width="100%"><tr><td valign="middle" align="center" width="33%"><h4>01　Find</h4><img src="assets/ledger.png" width="100%" alt="01　Find"><p>Search by shop, amount, account or note.</p></td><td valign="middle" align="center" width="34%"><h4>02　Compare</h4><img src="assets/stats.png" width="100%" alt="02　Compare"><p>Check category limits and net spending.</p></td><td valign="middle" align="center" width="33%"><h4>03　Explore</h4><img src="assets/calendar.png" width="100%" alt="03　Explore"><p>Tap a day to see its purchases.</p></td></tr></table>
 
-**Plan around payday.** Set a monthly budget and choose the start of your cycle. Flow.MY accounts for money reserved for bills, then divides the available balance across the remaining days. Overspending shows up as a negative balance.
+<details><summary><strong>Budget cycles, reserves and goals</strong></summary><p>Choose the start of your budget cycle. Flow.MY reserves unpaid bills and spreads the rest across the days left. Overspending appears as a negative balance. Follow savings goals, recurring charges, cards and instalments.</p></details>
 
-| View | What you can check |
-| --- | --- |
-| **Ledger** | Search by merchant, account, amount or note. Filter expenses, transfers, refunds and repayments. |
-| **Categories** | Compare groceries, transport, shopping and other spending against category limits. |
-| **Calendar** | Find unusually expensive days and tap through to individual purchases. |
-| **Reports** | Look back at the last seven days or the year. Schedule a Sunday spending summary. |
-| **Accounts** | Track savings goals, recurring charges, outstanding splits and upcoming card or instalment payments. |
+<details><summary><strong>Weekly reports and reconciliations</strong></summary><p>Check the last seven days, schedule a Sunday summary or look back over the year. Reconcile purchases, refunds and repayments across cash, cards and wallets.</p></details>
 
-## Quick entry
+## Style
 
-![On-device receipt recognition and the shortcut for entering 825 as RM 8.25.](images/capture.png)
+<table width="100%"><tr><td valign="middle" align="center" width="33%"><img src="assets/jade.svg" width="100%" alt=""><h3>Jade</h3><img src="assets/malay.png" width="100%" alt="Jade"><p>Bahasa Melayu</p></td><td valign="middle" align="center" width="34%"><img src="assets/blue.svg" width="100%" alt=""><h3>Ocean</h3><img src="assets/chinese.png" width="100%" alt="Ocean"><p>简体中文</p></td><td valign="middle" align="center" width="33%"><img src="assets/pink.svg" width="100%" alt=""><h3>Dusk</h3><img src="assets/dusk.png" width="100%" alt="Dusk"><p>English</p></td></tr></table>
 
-**Paying cash at a pasar malam?** The last two digits are sen. Type `1` for RM 0.01, `11` for RM 0.11 or `111` for RM 1.11.
+<p align="center">Choose any language with any palette. Use light, dark or system appearance.</p>
 
-- **Text and voice** · Type a short note like `Lunch 1200` for RM 12.00, or use offline speech recognition on a supported device.
-- **Receipt scanning** · Choose or share a receipt or payment screenshot. On-device recognition suggests details for you to check before saving.
-- **Payment history** · Review multiple detected purchases from a supported wallet history screenshot and select the entries to keep.
-
-## Themes
-
-![Jade in Bahasa Melayu, Ocean in Simplified Chinese, and Dusk in English.](images/themes.png)
-
-**Jade · Ocean · Dusk** each work with light mode, dark mode or the phone’s appearance. Switch languages independently of the palette.
-
-<div align="center">
-
-**Baki hari ini　 ✦ 　今天还能花　 ✦ 　Left today**
-
-</div>
-
-## Widgets
-
-![Widget style controls and a breakdown of today's available budget in Dusk.](images/widgets.png)
-
-**A quick check before the next purchase.** The compact widget shows today’s net spending and a seven-day trend. The larger widget shows budget usage and how much is left today. Tap **+** to add an expense.
-
-Use a separate widget palette or a personal background photo. Themed payment cards follow the widget style. The app, widgets, notifications and spending reports use the same ledger on your phone.
+<table width="100%"><tr><td valign="middle" align="left" width="50%"><img src="assets/app.svg" width="39" alt=""><h3>3 × 1　Today</h3><p>Net spending, a seven-day trend and a quick add button on your Android home screen.</p></td><td valign="middle" align="left" width="50%"><img src="assets/data.svg" width="39" alt=""><h3>4 × 2　Budget</h3><p>See how much of your budget is used and what’s left today. Choose a widget colour or photo independently of the app.</p></td></tr></table>
 
 ## Privacy
 
-**Your ledger stays on your phone.** No account is required. You can enter purchases manually without giving Flow.MY access to notifications.
+**What stays on your device?** Flow.MY 2.5.5 stores entries locally, processes receipt images on the phone and does not request Android’s INTERNET permission. Automatic Android backup is disabled. Export an encrypted backup before changing phones.
 
-- Hide amounts on screen and in widgets. Enable device unlock protection for the ledger.
-- Export an encrypted backup before changing phones. Keep the backup password safe.
-- Import historical transactions from CSV, preview them and check for duplicates. Export confirmed entries for your own analysis. CSV files can contain sensitive financial details.
+**The interactive web demo** uses fictional payments. It never reads your phone’s notifications or connects to a bank. Your demo entries stay in the tab until you reload or reset it.
 
-[![Flow.MY · Made in Malaysia by Kyo877](images/signature.png)](https://github.com/Kyo877)
+
+<table width="100%"><tr><td valign="middle" align="center" width="12%"><img src="assets/lock.svg" width="50" alt=""></td><td valign="middle" align="left" width="88%"><b>One ledger on your phone.</b> The app, widgets, reports and notifications share the same entries. Hide amounts or enable device unlock protection. No account required.</td></tr></table>
+
+<details><summary><strong>Permissions, backups and CSV</strong></summary><p>Auto capture is optional. Android notification access can expose sensitive messages and codes. Choose your sources and revoke access in Android Settings whenever you like. Voice entry uses the microphone. Themed pop-ups require permission to display over other apps. Export a password-protected encrypted backup before changing phones. Preview CSV imports for duplicates and keep financial exports private. CSV files are readable and the backup password cannot be recovered.</p></details>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+<p align="center"><a href="https://kyo877.github.io/Flow.MY_Android/"><strong>Open the interactive demo ↗</strong></a><br><br><b>Flow.MY　✦　Made in Malaysia by <a href="https://github.com/Kyo877">@Kyo877</a></b><br><sub>Android · 2.5.5 · Interface previews use fictional transactions and separate test notifications.</sub></p>
+
