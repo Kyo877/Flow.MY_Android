@@ -13,6 +13,8 @@ h2{font-size:clamp(42px,5.5vw,73px);line-height:1;letter-spacing:-.07em;margin:1
 @media(max-width:980px){header,main,footer{padding-left:3%;padding-right:3%}.hero{gap:18px}.card{padding:26px}.card.wide h3{max-width:57%}.tools{gap:9px}nav{gap:15px}}
 @media(max-width:790px){.hero{grid-template-columns:1fr;margin-top:0}main,header,footer{padding-left:5%;padding-right:5%}header{height:72px}.copy{padding:14px 0}.copy>p{font-size:16px}.tools{margin-top:17px;font-size:14px;flex-wrap:wrap}.actions{margin:18px 0 8px}.hero h1{font-size:clamp(53px,12vw,78px);margin:17px 0}.card,.card.wide{grid-column:span 12;min-height:0}.gallery{gap:7px}.shot{padding:16px 5% 0;border-radius:15px}.shot img{border-radius:9px}.shot h3{font-size:19px}.shot small{font-size:11px}.end{padding:28px}.end h2{font-size:36px}nav{display:none}.badge{font-size:11px;gap:6px;padding:9px}.logo{font-size:24px}.logo img{width:34px}.cta,.outline{font-size:14px;padding:14px 16px}.card h3{font-size:32px}.card.wide img.frame{width:39%;right:2%;top:20%}#stage{min-height:675px;border-radius:25px}.tools label{font-size:12px}.card.wide p{font-size:15px;max-width:55%}}
 @media(max-width:400px){.phone{width:96%;border-width:6px}.tools{gap:7px}.cta,.outline{font-size:13px;padding:14px 12px}.card{padding:21px}.badge{max-width:158px}.palettes{gap:4px}}@media(prefers-reduced-motion:reduce){*{animation-duration:0s!important}}
+#wallet{position:absolute;inset:0;background:linear-gradient(#e0dcff,#f7f6ff 47%);color:#201a47;z-index:2;text-align:center;overflow-y:auto;animation:slide .26s ease-out;padding:0 17px 14px}
+#wallet:empty{display:none}#wallet .status{padding-inline:4px}.walletHead{font:18px Gro;margin:14px 0 18px}.walletHead button,.walletHead span{width:38px;font-size:24px}.walletHead small{font:11px monospace;color:#5836b9;background:white;border-radius:7px;padding:4px 6px}.walletHead .row{gap:5px}.walletCard{background:white;padding:20px 15px;border-radius:23px;box-shadow:0 8px 24px #4032980b}.walletCard h3{font:20px Gro;margin:7px 0}.walletCard p,#wallet p{color:#605b78;font-size:13px}.walletCard .avatar{display:grid;place-items:center;width:58px;height:58px;border-radius:20px;background:#f0ebff;color:#6347bf;margin:0 auto 10px}.avatar svg{width:28px;height:28px}.walletCard hr{border:0;border-top:1px dashed #dbd7ed;margin:18px 0}.walletCard .sum{font:34px Gro;letter-spacing:-1.6px;margin:5px 0 12px}.scenarios{display:flex;gap:6px;justify-content:center}.scenarios button{font-size:13px;font-weight:bold;padding:10px 12px;border-radius:12px;color:#58458c;background:#f3f1fa}.scenarios .chosen{color:#fff;background:#6d48dd}#wallet .send{font:bold 15px Arial;color:white;width:100%;margin:15px 0 10px;border-radius:14px;padding:16px 8px;background:#5b39ce}#wallet .back{padding:9px;color:#5938bc;font:bold 14px Arial}.demoTag{display:inline-block;color:#5940b6;letter-spacing:1px;font:11px monospace;margin:15px 0 10px}.walletCard .tick{background:#e3f9ed;color:#176540;border-radius:50%;font:34px Gro;margin-top:16px;animation:slide .3s ease-out}.walletCard .row{margin-top:16px;font-size:13px}.walletCard .row b{font:14px Gro}.result{min-height:68px;display:grid;place-content:center;font-size:14px;line-height:1.4}.result button{color:#5038c3;font-weight:bold;padding:11px 8px;border:1px solid #c7b9f1;border-radius:14px}#wallet .result+.send{margin-top:0}.notice{padding:12px 10px 6px}.notice .flex{gap:7px}.notice small{font-size:11px}.notice .row{gap:5px}.notice .flex small:first-child{font-size:12px;font-weight:bold;color:var(--hilite)}.notice .flex{text-align:left}.notice .row+.row{margin-top:6px}.notice button{font-size:13px}.notice .row:first-child button{padding-inline:8px}.notice img{width:31px}.notice .flex b{font-size:19px}.notice .flex div{line-height:1.25}@keyframes slide{from{transform:translateY(24px);opacity:.3}}
 </style></head>
 <body><header><a href="#demo" class="logo"><img src="assets/mark.svg" alt="">Flow.MY</a><nav><a href="#demo">Try it</a><a href="#features">Features</a><a href="#privacy">Privacy</a></nav><a class="badge play" href="#launch"><i class="tri"></i>Google Play · Coming soon</a></header>
 <main>
@@ -20,13 +22,13 @@ h2{font-size:clamp(42px,5.5vw,73px);line-height:1;letter-spacing:-.07em;margin:1
 <div class="kicker"><i class="dot"></i>Interactive demo　 /　 Malaysia</div>
 <h1>Every ringgit.<br><em>Every sen.</em></h1>
 <p>From morning kopi to a midnight mamak run. Track what you actually spend and see how much is left for today.</p>
-<div class="actions"><button class="cta" onclick="pay()" id="simulate"><i data-icon="bell"></i>Simulate payment</button><button class="outline" onclick="split()">Split a bill　↗</button></div>
-<small>Sample money only. No bank login or notification access.</small>
+<div class="actions"><button class="cta" onclick="transfer()" id="simulate"><i data-icon="bell"></i>Try a transfer</button><button class="outline" onclick="split()">Split a bill　↗</button></div>
+<small>Try a transfer in a demo wallet. No real money or notification access.</small>
 <div class="tools"><div class="palettes"><button style="background:#278561" onclick="tone(0)" aria-label="Jade" aria-pressed="true"></button><button style="background:#4a70c4" onclick="tone(1)" aria-label="Ocean" aria-pressed="false"></button><button style="background:#a24f6d" onclick="tone(2)" aria-label="Dusk" aria-pressed="false"></button></div><label>Pop-up <select id="seconds"><option value="5">Auto · 5s</option><option value="8" selected>8 seconds</option><option value="10">10 seconds</option></select></label><button class="reset" onclick="reset()">Reset demo</button></div>
 </div>
 <div id="stage"><span class="spark">✦</span><span class="spark alt">✦</span>
-<div class="phone"><div class="status"><span>09:41</span><i class="camera"></i><span>▴▴　5G　▰</span></div><div class="top row"><b>Flow.MY</b><button onclick="pay()"><i data-icon="bell"></i>Test payment</button></div>
-<div id="screen"></div><div class="tabs"></div><div id="layer"></div><div id="pop" aria-live="polite"></div><div id="feedback" role="status"></div></div></div></section>
+<div class="phone"><div class="status"><span>09:41</span><i class="camera"></i><span>▴▴　5G　▰</span></div><div class="top row"><b>Flow.MY</b><button onclick="transfer()"><i data-icon="bell"></i>Try wallet</button></div>
+<div id="screen"></div><div class="tabs"></div><div id="wallet"></div><div id="layer"></div><div id="pop" aria-live="polite"></div><div id="feedback" role="status"></div></div></div></section>
 <section id="privacy"><div class="kicker"><i data-icon="lock"></i> Privacy　 /　 Flow.MY 2.5.5</div>
 <h2>Your ledger stays <em>on your phone.</em></h2>
 <div class="cards"><article class="card wide"><i data-icon="lock"></i><h3>No bank login.<br>No cloud account.</h3><p>Flow.MY 2.5.5 keeps your ledger on the device. The Android app doesn’t request internet permission. Hide amounts in public or protect access with device unlock.</p><img class="frame" src="assets/budget.png" alt="Local budget breakdown"></article>
@@ -58,15 +60,15 @@ const cats=['Food','Transport','Shopping'],rm=v=>(v<0?'−':'')+'RM '+(Math.abs(
 let items,pending,page,sequence,draft,digits,timer,toastTimer,amountMode;
 function focusDemo(){let box=$('.phone').getBoundingClientRect();if(box.top<0||box.bottom>innerHeight)$('#stage').scrollIntoView({block:'center'})}
 function tone(n){$('#stage').className=['','ocean','dusk'][n];document.querySelectorAll('.palettes button').forEach((b,i)=>b.setAttribute('aria-pressed',i===n))}
-function hide(){clearTimeout(timer);$('#pop').innerHTML='';if($('.pending'))$('.pending').hidden=false}
+function hide(){clearTimeout(timer);clearTimeout(alertDelay);if(receipt&&pending&&$('.result'))$('.result').innerHTML='<button onclick="pay()">Review in Flow.MY ↓</button>';$('#pop').innerHTML='';if($('.pending'))$('.pending').hidden=false}
 function closeSheet(){$('#layer').innerHTML=''}
-function go(t){closeSheet();hide();page=t;render();$('#screen').scrollTop=0}
+function go(t){leaveWallet();closeSheet();hide();page=t;render();$('#screen').scrollTop=0}
 function reset(){items=[{name:'Kopi ais',amt:320,cat:0},{name:'Nasi lemak',amt:750,cat:0}];sequence=0;pending=null;$('#feedback').innerHTML='';go('Home')}
 function notify(t){clearTimeout(toastTimer);$('#feedback').innerHTML='<div class="msg">'+t+'</div>';toastTimer=setTimeout(()=>$('#feedback').innerHTML='',2300)}
 function render(){
  const total=items.reduce((s,e)=>s+e.amt,0),left=4268-total,month=70970+total;
  let html=pending?'<button class="pending" onclick="pay()">1 pending · Review '+rm(pending.amt)+' →</button>':''
- if(page==='Home')html+=`<div class="money"><div class="row"><small>Left today</small><small>15 days left</small></div><div class="cash ${left<0?'danger':''}"><span>RM</span> ${(left/100).toFixed(2)}</div><div class="row"><small>Spent today ${rm(total)}</small><small>Budget RM 1,350</small></div><div class="bar"><div style="width:${Math.min(month/1350,100)}%"></div></div></div><div class="quick"><button onclick="manual()">${icon('plus')}Add entry</button><button onclick="split()">${icon('aa')}Split bill</button><button onclick="pay()">${icon('bell')}Pay</button></div>`;
+ if(page==='Home')html+=`<div class="money"><div class="row"><small>Left today</small><small>15 days left</small></div><div class="cash ${left<0?'danger':''}"><span>RM</span> ${(left/100).toFixed(2)}</div><div class="row"><small>Spent today ${rm(total)}</small><small>Budget RM 1,350</small></div><div class="bar"><div style="width:${Math.min(month/1350,100)}%"></div></div></div><div class="quick"><button onclick="manual()">${icon('plus')}Add entry</button><button onclick="split()">${icon('aa')}Split bill</button><button onclick="transfer()">${icon('bell')}Pay</button></div>`;
  const label=page==='Home'?'Recent activity':page==='Ledger'?'Today’s ledger':'Today by category';
  html+='<div class="row"><h3>'+label+'</h3>'+(page==='Home'?'<button class="text" onclick="go(\'Ledger\')">All entries →</button>':rm(total))+'</div>';
  if(page==='Stats'){
@@ -81,32 +83,64 @@ function render(){
 }
 function undo(i){items.splice(i,1);render();notify('Entry removed')}
 function commit(e){items.unshift(e);go('Home');notify(rm(e.amt)+' saved · Budget updated')}
+let alertDelay,receipt=null
+const examples=[['Kedai Makan Ali',1250,0,'Lunch'],['Rapid KL',460,1,'Train'],['Night market',890,2,'Market']]
+const wallet=()=>$('#wallet')
+function leaveWallet(){clearTimeout(alertDelay);wallet().innerHTML='';receipt=null}
+function walletHead(){return '<div class="status"><span>09:41</span><i class="camera"></i><span>▴▴　5G　▰</span></div><div class="walletHead row"><button aria-label="Back to Flow.MY" onclick="go(\'Home\')">←</button><div class="row">Pocket Wallet <small>DEMO</small></div><span></span></div>'}
+function transfer(i=0){
+ focusDemo();clearTimeout(alertDelay);closeSheet();hide();$('#feedback').innerHTML=''
+ if(pending){if(!receipt){receipt={...pending,amt:pending.original||pending.amt};showResult()}pay();return}
+ receipt=null
+ const [name,amt,cat,label]=examples[i]
+ wallet().innerHTML=walletHead()+`<div class="walletCard"><div class="avatar">${icon(cats[cat].toLowerCase())}</div><p>Send to</p><h3>${name}</h3><hr><p>Choose a sample transfer</p><div class="sum">${rm(amt)}</div><div class="scenarios">${examples.map((e,j)=>'<button class="'+(i===j?'chosen':'')+'" onclick="transfer('+j+')">'+e[3]+'</button>').join('')}</div></div><span class="demoTag">SIMULATION ONLY · NO REAL MONEY</span><p>Send a sample payment and watch for a Flow.MY alert over this wallet.</p><button class="send" id="send" onclick="sendMoney(${i})">Transfer ${rm(amt)} →</button><button class="back" onclick="go('Home')">Back to Flow.MY</button>`
+ wallet().scrollTop=0
+}
+function sendMoney(i){
+ if(pending||receipt)return
+ const [name,amt,cat]=examples[i];receipt={name,amt,cat,source:'Wallet'};pending={...receipt,original:amt}
+ render();showResult()
+ alertDelay=setTimeout(()=>{if(receipt&&pending)pay()},850)
+}
+function showResult(){
+ wallet().innerHTML=walletHead()+`<div class="walletCard"><span class="demoTag">SIMULATION · NO MONEY MOVED</span><div class="avatar tick">✓</div><h3>Demo transfer successful</h3><div class="sum">${rm(receipt.amt)}</div><hr><div class="row">Sent to <b>${receipt.name}</b></div><div class="row">From <b>Demo balance</b></div></div><div class="result" aria-live="polite">Waiting for Flow.MY…</div><button class="send" id="return" onclick="go('Home')">Open Flow.MY →</button><button class="back" id="repeat" hidden onclick="transfer()">Try another transfer</button>`
+ wallet().scrollTop=0
+}
+function finishWallet(saved){
+ const e=pending;pending=null;hide();closeSheet()
+ if(saved)items.unshift(e)
+ render()
+ $('.result').innerHTML=saved?'<b>✓ Flow.MY saved '+rm(e.amt)+' · '+cats[e.cat]+'</b><small>Only your demo ledger changed.</small>':'<b>Ignored by Flow.MY</b><small>Your demo budget is unchanged.</small>'
+ $('#repeat').hidden=false
+}
+
 function pay(){
  focusDemo();closeSheet();hide();$('#feedback').innerHTML='';
- if(!pending){const [name,amt,cat]=[['Kedai Makan Ali',1250,0],['Rapid KL',460,1],['Night market',890,2]][sequence++%3];pending={name,amt,cat,source:'Wallet'}}
+ if(!pending)return;
+ if(receipt&&$('.result'))$('.result').innerHTML='<small>Demo only · No real money moved</small>';
  render();$('#screen').scrollTop=0;
  const s=+$('#seconds').value;
- $('#pop').innerHTML=`<div class="notice"><div class="row"><div class="flex"><img src="assets/mark.svg" alt=""><div><small>Demo · ${pending.name}</small><b>${rm(pending.amt)}</b></div></div><button onclick="amount(true)">✎ Edit</button></div><div class="row"><button onclick="confirmPay()">Confirm</button><button onclick="category()">${cats[pending.cat]} ▾</button><button onclick="ignore()">Ignore</button></div><div class="line" style="animation-duration:${s}s"></div></div>`;
+ $('#pop').innerHTML=`<div class="notice"><div class="row"><div class="flex"><img src="assets/mark.svg" alt=""><div><small>Flow.MY · Review</small><small>${pending.name}</small><b>${rm(pending.amt)}</b></div></div><button onclick="amount(true)">✎ Edit</button></div><div class="row"><button onclick="confirmPay()">Confirm</button><button onclick="category()">${cats[pending.cat]} ▾</button><button onclick="ignore()">Ignore</button></div><div class="line" style="animation-duration:${s}s"></div></div>`;
  if($('.pending'))$('.pending').hidden=true;timer=setTimeout(hide,s*1000)
 }
-function confirmPay(){if(!pending)return;let e=pending;pending=null;commit(e)}
-function ignore(){pending=null;hide();render();notify('Ignored · Budget unchanged')}
+function confirmPay(){if(!pending)return;if(receipt)return finishWallet(true);let e=pending;pending=null;commit(e)}
+function ignore(){if(receipt)return finishWallet(false);pending=null;hide();render();notify('Ignored · Budget unchanged')}
 function sheet(title,body){hide();$('#feedback').innerHTML='';$('#layer').innerHTML='<div class="sheet" role="dialog" aria-label="'+title+'"><div class="row"><h3>'+title+'</h3><button aria-label="Close" onclick="closeSheet()">✕</button></div>'+body+'</div>'}
 function choice(c,action){return '<div class="choice">'+cats.map((n,i)=>`<button class="${i===c?'selected':''}" onclick="${action}(${i})">${n}</button>`).join('')+'</div>'}
 function category(){sheet('Choose category',choice(pending.cat,'picked'))}
 function picked(i){pending.cat=i;pay()}
-function manual(){focusDemo();draft=0;amount(false)}
+function manual(){leaveWallet();focusDemo();draft=0;amount(false)}
 function amount(edit){
- amountMode=edit;digits='';sheet(edit?'Edit payment':'Cash entry','<p>Type in sen. 825 → RM 8.25</p><output id="entry">'+(edit?rm(pending.amt):'RM 0.00')+'</output>'+(edit?'':'<div id="picks">'+choice(draft,'selectDraft')+'</div>')+'<div class="keys">'+[1,2,3,4,5,6,7,8,9,'C',0,'⌫'].map(k=>`<button onclick="digit('${k}')">${k}</button>`).join('')+'</div><button class="primary" onclick="saveAmount()">'+(edit?'Review amount':'Save expense')+'</button>')
+ amountMode=edit;digits='';sheet(edit?'Edit ledger amount':'Cash entry','<p>Type in sen. 825 → RM 8.25</p><output id="entry">'+(edit?rm(pending.amt):'RM 0.00')+'</output>'+(edit?'':'<div id="picks">'+choice(draft,'selectDraft')+'</div>')+'<div class="keys">'+[1,2,3,4,5,6,7,8,9,'C',0,'⌫'].map(k=>`<button onclick="digit('${k}')">${k}</button>`).join('')+'</div><button class="primary" onclick="saveAmount()">'+(edit?'Review amount':'Save expense')+'</button>')
 }
 function selectDraft(i){draft=i;$('#picks').innerHTML=choice(i,'selectDraft')}
 function digit(k){
  if(k==='C')digits='';else if(k==='⌫')digits=digits.slice(0,-1);else if(digits.length<7)digits+=k;
  $('#entry').textContent=rm(+digits)
 }
-function saveAmount(){if(!+digits){$('#entry').textContent='Enter an amount';return}if(amountMode){pending.amt=+digits;pay()}else commit({name:'Cash entry',amt:+digits,cat:draft})}
+function saveAmount(){if(amountMode&&!digits){pay();return}if(!+digits){$('#entry').textContent='Enter an amount';return}if(amountMode){pending.amt=+digits;pay()}else commit({name:'Cash entry',amt:+digits,cat:draft})}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){hide();closeSheet()}if(!$('#entry'))return;if(/^\d$/.test(e.key))digit(e.key);if(e.key==='Backspace')digit('⌫')})
-function split(){focusDemo();sheet('Mamak dinner','<p>RM 84.00 · Number of people including you</p><div class="choice count">'+[2,3,4,5,6].map(n=>`<button onclick="group(${n})">${n}</button>`).join('')+'</div><p>Your share</p><b id="value"></b><small id="owing"></small><button class="primary" onclick="commit({name:\'Mamak dinner\',cat:0,people:draft,amt:8400/draft,owed:8400-8400/draft})">Save my share</button>');group(4)}
+function split(){leaveWallet();focusDemo();sheet('Mamak dinner','<p>RM 84.00 · Number of people including you</p><div class="choice count">'+[2,3,4,5,6].map(n=>`<button onclick="group(${n})">${n}</button>`).join('')+'</div><p>Your share</p><b id="value"></b><small id="owing"></small><button class="primary" onclick="commit({name:\'Mamak dinner\',cat:0,people:draft,amt:8400/draft,owed:8400-8400/draft})">Save my share</button>');group(4)}
 function group(n){draft=n;document.querySelectorAll('.count button').forEach(b=>b.classList.toggle('selected',+b.textContent===n));$('#value').textContent=rm(8400/n);$('#owing').textContent='Friends owe you '+rm(8400-8400/n)}
 reset()
 </script></body><!--

@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Every ringgit. Every sen.</strong><br>Personal spending on Android, made in Malaysia.</p>
 
-<p align="center"><a href="https://kyo877.github.io/Flow.MY_Android/"><img src="assets/try.svg" width="320" alt="Try Flow.MY in your browser"></a><br><sub>Simulate a payment · Split a bill · See your budget change</sub></p>
+<p align="center"><a href="https://kyo877.github.io/Flow.MY_Android/"><img src="assets/try.svg" width="320" alt="Try Flow.MY in your browser"></a><br><sub>Try a wallet transfer · Split a bill · See your budget change</sub></p>
 
 <p align="center"><strong>No bank login　·　No cloud account　·　No internet permission in the Android app</strong><br><sub>Android app 2.5.5　 /　 Google Play release planned</sub></p>
 
